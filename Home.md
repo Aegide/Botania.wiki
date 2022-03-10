@@ -4,6 +4,9 @@
 | crafting_multi | misc/shiny_flowers.json | Floating Flower |
 | crafting_multi | basics/flowers.json | Mystical Petal |
 | crafting_multi | devices/craft_crate.json | Crafting Pattern |
+
+| Type | Resource | Text |
+| ------------- | ------------- | ------------- |
 | mana_infusion| mana_conjuration.json | Leaves |
 | mana_infusion| mana/pool.json | Manasteel |
 | mana_infusion| devices/mana_alchemy.json | Seeds |
