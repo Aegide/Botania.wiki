@@ -1,4 +1,5 @@
-List
+List of elements i would have liked to change.
+I didn't changed them because i preferred to re-use existing (and already translated) entries.
 
 ### crafting_multi
 
