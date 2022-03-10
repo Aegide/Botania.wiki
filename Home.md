@@ -4,7 +4,7 @@ Below are the elements i would have liked to change.
 
 But i didn't change them because i preferred to re-use existing (and already translated) entries.
 
-If you think that's not a big deal, i can add those as well.
+If you think that's not a big deal to add new un-translated entries, i can add those as well.
 
 ### crafting_multi
 
