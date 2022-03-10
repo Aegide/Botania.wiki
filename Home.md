@@ -1,4 +1,4 @@
-"crafting_multi" and "mana_infusion" will use the first element when no "heading" is provided, which sometimes creates weird titles.
+**crafting_multi** and **mana_infusion** will use the first element when no **heading** is provided, which sometimes creates weird titles.
 
 Below are the elements i would have liked to change.
 
