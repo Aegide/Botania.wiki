@@ -1,7 +1,8 @@
 "crafting_multi" and "mana_infusion" will use the first element when no "heading" is provided, which sometimes creates weird titles.
 
-Below are the list of elements i would have liked to change.<br>
-But i didn't change them because i preferred to re-use existing (and already translated) entries.<br>
+Below are the elements i would have liked to change.
+
+But i didn't change them because i preferred to re-use existing (and already translated) entries.
 If you think that's not a big deal, i can add those as well.
 
 ### crafting_multi
