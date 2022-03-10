@@ -7,7 +7,7 @@
 | misc/shiny_flowers.json | Floating Flower |
 | basics/flowers.json | Mystical Petal |
 | devices/craft_crate.json | Crafting Pattern |
-
+<br>
 ### mana_infusion
 
 | Resource | Text |
