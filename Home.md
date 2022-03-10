@@ -1,5 +1,5 @@
 List of elements i would have liked to change.<br>
-I didn't changed them because i preferred to re-use existing (and already translated) entries.
+But i didn't change them because i preferred to re-use existing (and already translated) entries.
 
 ### crafting_multi
 
