@@ -1,7 +1,8 @@
+List
 
-### crafting_multi 
+### crafting_multi
 
-| Resource | Text |
+| Resource | Heading |
 | ------------- | ------------- |
 | misc/shiny_flowers.json | Glimmering Flower |
 | misc/shiny_flowers.json | Floating Flower |
@@ -12,7 +13,7 @@
 
 ### mana_infusion
 
-| Resource | Text |
+| Resource | Heading |
 | ------------- | ------------- |
 | mana_conjuration.json | Leaves |
 | mana/pool.json | Manasteel |
