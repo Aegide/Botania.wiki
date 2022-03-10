@@ -1,23 +1,28 @@
-| Type | Resource | Text |
-| ------------- | ------------- | ------------- |
-| crafting_multi | misc/shiny_flowers.json | Glimmering Flower |
-| crafting_multi | misc/shiny_flowers.json | Floating Flower |
-| crafting_multi | basics/flowers.json | Mystical Petal |
-| crafting_multi | devices/craft_crate.json | Crafting Pattern |
 
-| Type | Resource | Text |
-| ------------- | ------------- | ------------- |
-| mana_infusion| mana_conjuration.json | Leaves |
-| mana_infusion| mana/pool.json | Manasteel |
-| mana_infusion| devices/mana_alchemy.json | Seeds |
-| mana_infusion| devices/mana_alchemy.json | Stone |
-| mana_infusion| devices/mana_alchemy.json | Grass |
-| mana_infusion| devices/mana_alchemy.json | Wood |
-| mana_infusion| devices/mana_alchemy.json | Sapling |
-| mana_infusion| devices/mana_alchemy.json | Quartz |
-| mana_infusion| devices/mana_alchemy.json | Vine & Lilypad |
-| mana_infusion| devices/mana_alchemy.json | Slimeball & Cactus |
-| mana_infusion| devices/mana_alchemy.json | Glowstone & Redstone |
-| mana_infusion| devices/mana_alchemy.json | Clay & Brick |
-| mana_infusion| devices/mana_alchemy.json | Flower |
-| mana_infusion| devices/mana_alchemy.json | Apple & Berries |
+### crafting_multi 
+
+| Resource | Text |
+| ------------- | ------------- |
+| misc/shiny_flowers.json | Glimmering Flower |
+| misc/shiny_flowers.json | Floating Flower |
+| basics/flowers.json | Mystical Petal |
+| devices/craft_crate.json | Crafting Pattern |
+
+### mana_infusion
+
+| Resource | Text |
+| ------------- | ------------- |
+| mana_conjuration.json | Leaves |
+| mana/pool.json | Manasteel |
+| devices/mana_alchemy.json | Seeds |
+| devices/mana_alchemy.json | Stone |
+| devices/mana_alchemy.json | Grass |
+| devices/mana_alchemy.json | Wood |
+| devices/mana_alchemy.json | Sapling |
+| devices/mana_alchemy.json | Quartz |
+| devices/mana_alchemy.json | Vine & Lilypad |
+| devices/mana_alchemy.json | Slimeball & Cactus |
+| devices/mana_alchemy.json | Glowstone & Redstone |
+| devices/mana_alchemy.json | Clay & Brick |
+| devices/mana_alchemy.json | Flower |
+| devices/mana_alchemy.json | Apple & Berries |
