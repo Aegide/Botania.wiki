@@ -1,3 +1,25 @@
+### LANG
+
+| Resource | Heading |
+| ------------- | ------------- |
+| misc/shiny_flowers.json | Glimmering Flower |
+| misc/shiny_flowers.json | Floating Flower |
+| basics/flowers.json | Mystical Petal |
+| devices/craft_crate.json | Crafting Pattern |
+
+
+
+
+
+
+
+
+
+
+
+
+### Text
+
 **crafting_multi** and **mana_infusion** will use the first element when no **heading** is provided, which sometimes creates weird titles.
 
 Below are the elements i would have liked to change.
