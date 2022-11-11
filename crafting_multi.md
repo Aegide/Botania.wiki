@@ -22,8 +22,10 @@
 | devices\craft_crate | craftCrate10 | Crafting Pattern | ![image](https://user-images.githubusercontent.com/43409914/201363949-28cbc9e4-1ef4-4539-a201-1e4b17d33b1c.png) | 
 | ender\flight_tiara | flightTiara3 | | ![image](https://user-images.githubusercontent.com/43409914/201364742-e4b5c2f0-4b8b-4460-ae87-9ed124b8cd7f.png) | 
 | functional_flowers\marimorphosis | botania.entry.apothecary | Petal Apothecary | ![image](https://user-images.githubusercontent.com/43409914/201365444-ca077c4a-9674-4a2f-a264-cf8e5f64aad3.png) | 
-| aaaaaa | botania.entry.sparkUpgrades | Spark Augments | ![image](https://user-images.githubusercontent.com/43409914/201366263-4c84cc02-797d-46ad-856e-7056cc67a634.png) | 
-
+| mana\spark_upgrades | botania.entry.sparkUpgrades | Spark Augments | ![image](https://user-images.githubusercontent.com/43409914/201366263-4c84cc02-797d-46ad-856e-7056cc67a634.png) | 
+| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
+| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
+| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
 
 
 
