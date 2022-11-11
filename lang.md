@@ -1,3 +1,6 @@
+<br><br>
+
+# Everything
 
 | Resource | Lines | Extra | Missing |
 | :-: | :-: | :-: |  :-: | 
@@ -13,3 +16,26 @@
 | de_de | 1291 | 269 | 2234 |
 | ko_kr | 1052 | 2 | 2206 |
 | es_ar | 82 | 0 | 3174 |
+
+
+<br><br>
+
+# ja_jp
+
+>> PRESENT IN (en_us) BUT ABSENT FROM (ja_jp)
+botaniamisc.dropTip2
+botaniamisc.dropTip3
+botania.page.flowers17
+botania.page.flowers18
+botania.page.flowerShrinking2
+botania.page.manaAlchemy42
+botania.page.manaAlchemy43
+botania.page.redString15
+
+>> PRESENT IN (ja_jp) BUT ABSENT FROM (en_us)
+botaniamisc.dropTip0
+botania.page.flowers10
+botania.page.flowers12
+botania.page.rainbowRod3
+
+<br><br>
