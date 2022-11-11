@@ -1,6 +1,6 @@
 
 | Resource | Lines | Extra | Missing |
-| - | - | - |  - | 
+| :-: | :-: | :-: |  :-: | 
 | en_us | 3256 | 0 | 0 | 
 | fr_fr | 3256 | 0 | 0 |
 | ja_jp | 3252 | 4 | 8 |
