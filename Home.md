@@ -1,11 +1,18 @@
 ### LANG
 
-| Resource | Heading |
-| ------------- | ------------- |
-| misc/shiny_flowers.json | Glimmering Flower |
-| misc/shiny_flowers.json | Floating Flower |
-| basics/flowers.json | Mystical Petal |
-| devices/craft_crate.json | Crafting Pattern |
+| Resource | Lines | Extra | Missing |
+| - | - | - |  - | 
+| fr_fr | 3000 | 0 | 0 | 
+
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
 
 
 
