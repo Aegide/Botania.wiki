@@ -30,8 +30,8 @@
 | mana\spark_upgrades | botania.entry.sparkUpgrades | Spark Augments | ![image](https://user-images.githubusercontent.com/43409914/201366263-4c84cc02-797d-46ad-856e-7056cc67a634.png) | 
 | misc\azulejo |  |  | ![image](https://user-images.githubusercontent.com/43409914/201366788-a955ba62-c36e-4b80-93d7-def7dd082be9.png) | 
 | misc\mushrooms | botania.entry.mushrooms | Shimmering Mushrooms | ![image](https://user-images.githubusercontent.com/43409914/201367369-555d7ba3-c597-4adf-af26-dd4622443cae.png) | 
-| aaaaaa | botania.page.shinyFlowers4| aaaaaa | aaaaaa |
-| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
+| aaaaaa | botania.page.shinyFlowers4| Glimmering Flower | ![image](https://user-images.githubusercontent.com/43409914/201369180-76c8026f-6022-4d63-9b42-587dbd2c34e6.png) |
+| aaaaaa | botania.page.shinyFlowers5 | Floating Flower | aaaaaa | 
 
 
 
