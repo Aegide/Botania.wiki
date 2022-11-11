@@ -1,6 +1,6 @@
  <br>
 
-# Different results - multiple results
+# Different possibilities - multiple products
 
 | Entry | Key | Text | Context | 
 | - | - | - |  - |
@@ -12,7 +12,7 @@
 
 <br>
 
-# Different results - one result
+# Different possibilities - one product
 
 
 
@@ -21,12 +21,12 @@
 | aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
 | basics\flowers.json | flowers15 | Dye| ![image](https://user-images.githubusercontent.com/43409914/201361437-062fa747-8d80-40de-9299-c633eb1fa77f.png)| 
 | basics\flowers.json | flowers16 | Petal Block| ![image](https://user-images.githubusercontent.com/43409914/201362269-1c48a493-5230-4cb3-95ce-49d82811139e.png) | 
-| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
+| devices\craft_crate.json | craftCrate10 | Crafting Pattern | ![image](https://user-images.githubusercontent.com/43409914/201363949-28cbc9e4-1ef4-4539-a201-1e4b17d33b1c.png) | 
 | aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
 
 <br>
 
-# Same results
+# Same possibilities
 
 
 | Entry | Key | Text | Context | 
