@@ -23,19 +23,19 @@
 # ja_jp
 
 >> PRESENT IN (en_us) BUT ABSENT FROM (ja_jp)
-botaniamisc.dropTip2
-botaniamisc.dropTip3
-botania.page.flowers17
-botania.page.flowers18
-botania.page.flowerShrinking2
-botania.page.manaAlchemy42
-botania.page.manaAlchemy43
-botania.page.redString15
+botaniamisc.dropTip2<br>
+botaniamisc.dropTip3<br>
+botania.page.flowers17<br>
+botania.page.flowers18<br>
+botania.page.flowerShrinking2<br>
+botania.page.manaAlchemy42<br>
+botania.page.manaAlchemy43<br>
+botania.page.redString15<br>
 
 >> PRESENT IN (ja_jp) BUT ABSENT FROM (en_us)
-botaniamisc.dropTip0
-botania.page.flowers10
-botania.page.flowers12
-botania.page.rainbowRod3
+botaniamisc.dropTip0<br>
+botania.page.flowers10<br>
+botania.page.flowers12<br>
+botania.page.rainbowRod3<br>
 
 <br><br>
