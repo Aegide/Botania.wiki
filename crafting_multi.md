@@ -1,6 +1,6 @@
  <br>
 
-# Different possibilities - multiple products
+# Multiple products
 
 | Entry | Key | Heading | Context | 
 | - | - | - |  - |
@@ -10,14 +10,11 @@
 | basics\flowers | botania.page.flowers14 | Mystical Petal | ![image](https://user-images.githubusercontent.com/43409914/201363152-1d9c4502-e562-48a8-8f30-97f340d98626.png)| 
 | misc\pavement | botania.entry.pavement | Portuguese Pavement | ![image](https://user-images.githubusercontent.com/43409914/201367686-fd9d10ac-c836-4567-a409-e4d9a1cc98e1.png) | 
 
-
-
-
-
-
+<br>
+<br>
 <br>
 
-# Different possibilities - one product
+# One product
 
 | Entry | Key | Heading | Context | 
 | - | - | - |  - |
@@ -34,6 +31,6 @@
 | tools\grass_seeds | botania.entry.grassSeeds | Pasture Seeds | ![image](https://user-images.githubusercontent.com/43409914/201370592-a924f1b5-00f2-4a56-a67b-8fdd2f4f2fd5.png) | 
 | tools\laputa_shard | | | ![image](https://user-images.githubusercontent.com/43409914/201372062-24efc3f5-5071-4074-a226-7526315a7012.png) | 
 
-
-
-
+<br>
+<br>
+<br>
