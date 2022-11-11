@@ -1,20 +1,35 @@
  
 
-# Different results
+# Different results - multiple results
 
 | Entry | Key | Text | Context | 
 | - | - | - |  - |
 | aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
 | basics\flowers.json | flowers14 | Mystical Petal | ![image](https://user-images.githubusercontent.com/43409914/201361306-c3607afa-bfe2-444a-ac6f-547884aef308.png) | 
+| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
+| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
+
+<br>
+
+# Different results - one result
+
+
+
+| Entry | Key | Text | Context | 
+| - | - | - |  - |
+| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
 | basics\flowers.json | flowers15 | Dye| ![image](https://user-images.githubusercontent.com/43409914/201361437-062fa747-8d80-40de-9299-c633eb1fa77f.png)| 
 | basics\flowers.json | flowers16 | Petal Block| ![image](https://user-images.githubusercontent.com/43409914/201362269-1c48a493-5230-4cb3-95ce-49d82811139e.png) | 
 | aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
 | aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
 
-
-
-
-
+<br>
 
 # Same results
 
+
+| Entry | Key | Text | Context | 
+| - | - | - |  - |
+| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
+| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
+| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
