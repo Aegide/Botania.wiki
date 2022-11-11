@@ -24,7 +24,7 @@
 | functional_flowers\marimorphosis | botania.entry.apothecary | Petal Apothecary | ![image](https://user-images.githubusercontent.com/43409914/201365444-ca077c4a-9674-4a2f-a264-cf8e5f64aad3.png) | 
 | mana\spark_upgrades | botania.entry.sparkUpgrades | Spark Augments | ![image](https://user-images.githubusercontent.com/43409914/201366263-4c84cc02-797d-46ad-856e-7056cc67a634.png) | 
 | misc\azulejo |  |  | ![image](https://user-images.githubusercontent.com/43409914/201366788-a955ba62-c36e-4b80-93d7-def7dd082be9.png) | 
-| aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
+| misc\mushrooms | botania.entry.mushrooms | Shimmering Mushrooms | ![image](https://user-images.githubusercontent.com/43409914/201367369-555d7ba3-c597-4adf-af26-dd4622443cae.png) | 
 | aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
 
 
