@@ -14,7 +14,7 @@
 
 # Different possibilities - one product
 
-| Entry | Key | Text | Context | 
+| Entry | Key | Heading | Context | 
 | - | - | - |  - |
 | aaaaaa | aaaaaa | aaaaaa | aaaaaa | 
 | basics\flowers | flowers15 | Dye| ![image](https://user-images.githubusercontent.com/43409914/201361437-062fa747-8d80-40de-9299-c633eb1fa77f.png)| 
