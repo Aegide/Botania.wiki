@@ -20,7 +20,7 @@
 | basics\flowers | flowers15 | Dye| ![image](https://user-images.githubusercontent.com/43409914/201361437-062fa747-8d80-40de-9299-c633eb1fa77f.png)| 
 | basics\flowers | flowers16 | Petal Block| ![image](https://user-images.githubusercontent.com/43409914/201362269-1c48a493-5230-4cb3-95ce-49d82811139e.png) | 
 | devices\craft_crate | craftCrate10 | Crafting Pattern | ![image](https://user-images.githubusercontent.com/43409914/201363949-28cbc9e4-1ef4-4539-a201-1e4b17d33b1c.png) | 
-| ender\flight_tiara | flightTiara3 | | ![image](https://user-images.githubusercontent.com/43409914/201364742-e4b5c2f0-4b8b-4460-ae87-9ed124b8cd7f.png) | 
+| ender\flight_tiara | | | ![image](https://user-images.githubusercontent.com/43409914/201364742-e4b5c2f0-4b8b-4460-ae87-9ed124b8cd7f.png) | 
 | functional_flowers\marimorphosis | botania.entry.apothecary | Petal Apothecary | ![image](https://user-images.githubusercontent.com/43409914/201365444-ca077c4a-9674-4a2f-a264-cf8e5f64aad3.png) | 
 | mana\spark_upgrades | botania.entry.sparkUpgrades | Spark Augments | ![image](https://user-images.githubusercontent.com/43409914/201366263-4c84cc02-797d-46ad-856e-7056cc67a634.png) | 
 | misc\azulejo |  |  | ![image](https://user-images.githubusercontent.com/43409914/201366788-a955ba62-c36e-4b80-93d7-def7dd082be9.png) | 
