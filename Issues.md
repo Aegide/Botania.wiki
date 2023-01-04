@@ -8,6 +8,6 @@
 | [Ring of Odin - health level does not save](https://github.com/VazkiiMods/Botania/issues/4255) | `investigate` `minor` | forge/curios|
 | [Bergamutes don't work on endoflames](https://github.com/VazkiiMods/Botania/issues/4254) | `bug` `minor` | forge/sounds |
 | [Botania breaks the loom](https://github.com/VazkiiMods/Botania/issues/4253) | `bug` `minor` | forge/loom |
-| []() | bbbb | cccc |
+| [Pasture seeds only consider current Y level](https://github.com/VazkiiMods/Botania/issues/4251) | `minor`| missing feature |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
