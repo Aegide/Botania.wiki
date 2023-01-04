@@ -7,7 +7,7 @@
 | [Crash while rendering a Block Entity](https://github.com/VazkiiMods/Botania/issues/4257) | `investigate` `minor` | render issue + private modpack|
 | [Ring of Odin - health level does not save](https://github.com/VazkiiMods/Botania/issues/4255) | `investigate` `minor` | forge/curios|
 | [Bergamutes don't work on endoflames](https://github.com/VazkiiMods/Botania/issues/4254) | `bug` `minor` | forge/sound|
-| []() | bbbb | cccc |
+| [https://github.com/VazkiiMods/Botania/issues/4253](https://github.com/VazkiiMods/Botania/issues/4253) | `bug` `minor` | forge/loom |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
