@@ -12,7 +12,7 @@
 | [Wand of the forest causes extreme client lag](https://github.com/VazkiiMods/Botania/issues/4250) |  `help-wanted` `bug` | big fucking lag |
 | [Corporea index doesn't localize](https://github.com/VazkiiMods/Botania/issues/4248) | `cant-reproduce` | |
 | [Crash in the overlay drawer](https://github.com/VazkiiMods/Botania/issues/4247) | `investigate` | |
-| []() | bbbb | cccc |
+| [Client crash on startup](https://github.com/VazkiiMods/Botania/issues/4246) |  `cant-reproduce` `wontfix` | "my addon for Botania" |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
