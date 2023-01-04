@@ -10,7 +10,7 @@
 | [Botania breaks the loom](https://github.com/VazkiiMods/Botania/issues/4253) | `bug` `minor` | forge/loom |
 | [Pasture seeds only consider current Y level](https://github.com/VazkiiMods/Botania/issues/4251) | `minor`| missing feature |
 | [Wand of the forest causes extreme client lag](https://github.com/VazkiiMods/Botania/issues/4250) |  `help-wanted` `bug` | big fucking lag |
-| []() | bbbb | cccc |
+| [Corporea index doesn't localize](https://github.com/VazkiiMods/Botania/issues/4248) | `cant-reproduce` | it works on my machine |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
