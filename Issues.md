@@ -22,7 +22,7 @@
 | [Warp Bore lens behavior inconsistent with documentation](https://github.com/VazkiiMods/Botania/issues/4225) | `investigate`| TL;DR |
 | [Petal apothecary comparator output](https://github.com/VazkiiMods/Botania/issues/4223) | `minor` | feature request |
 | [Warp + flare lenses have no special use](https://github.com/VazkiiMods/Botania/issues/4211) | `minor` | feature request |
-| []() | bbbb | cccc |
+| [Outdated poolCart entry](https://github.com/VazkiiMods/Botania/issues/4202) | `investigate` `misc-todo` | |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
