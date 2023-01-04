@@ -22,7 +22,7 @@
 | [Warp Bore lens behavior inconsistent with documentation](https://github.com/VazkiiMods/Botania/issues/4225) | `investigate`| TL;DR |
 | [Petal apothecary comparator output](https://github.com/VazkiiMods/Botania/issues/4223) | `minor` | feature request |
 | [Warp + flare lenses have no special use](https://github.com/VazkiiMods/Botania/issues/4211) | `minor` | feature request |
-| [Outdated poolCart entry](https://github.com/VazkiiMods/Botania/issues/4202) | `investigate` `misc-todo` | |
+| [Outdated poolCart entry](https://github.com/VazkiiMods/Botania/issues/4202) | `investigate`<br>`misc-todo` | |
 | [Some blocks can't be rotated from the side](https://github.com/VazkiiMods/Botania/issues/4201) | `minor` `bug` | |
 | [EMI compat for Corporea requests](https://github.com/VazkiiMods/Botania/issues/4200) | `minor` | feature request |
 | [Can't place water in apothecary](https://github.com/VazkiiMods/Botania/issues/4196) | `help-wanted` `bug` | Forge |
