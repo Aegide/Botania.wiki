@@ -6,8 +6,8 @@
 | [Wand of the Forest spreader beam ignores all blocks](https://github.com/VazkiiMods/Botania/issues/4259) | `minor` `bug`  | bug as old as the mod ? |
 | [Crash while rendering a Block Entity](https://github.com/VazkiiMods/Botania/issues/4257) | `investigate` | |
 | [Ring of Odin - health level does not save](https://github.com/VazkiiMods/Botania/issues/4255) | `investigate` `minor` | forge/curios|
-| [Bergamutes don't work on endoflames](https://github.com/VazkiiMods/Botania/issues/4254) | `bug` `minor` | forge/sounds |
-| [Botania breaks the loom](https://github.com/VazkiiMods/Botania/issues/4253) | `bug` `minor` | forge/loom |
+| [Bergamutes don't work on endoflames](https://github.com/VazkiiMods/Botania/issues/4254) | `minor` `bug`  | forge/sounds |
+| [Botania breaks the loom](https://github.com/VazkiiMods/Botania/issues/4253) | `minor` `bug` | forge/loom |
 | [Pasture seeds only consider current Y level](https://github.com/VazkiiMods/Botania/issues/4251) | `minor`| missing feature |
 | [Wand of the forest causes extreme client lag](https://github.com/VazkiiMods/Botania/issues/4250) |  `help-wanted` `bug` | big fucking lag |
 | [Corporea index doesn't localize](https://github.com/VazkiiMods/Botania/issues/4248) | `cant-reproduce` | |
