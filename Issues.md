@@ -9,7 +9,7 @@
 | [Bergamutes don't work on endoflames](https://github.com/VazkiiMods/Botania/issues/4254) | `bug` `minor` | forge/sounds |
 | [Botania breaks the loom](https://github.com/VazkiiMods/Botania/issues/4253) | `bug` `minor` | forge/loom |
 | [Pasture seeds only consider current Y level](https://github.com/VazkiiMods/Botania/issues/4251) | `minor`| missing feature |
-| [Wand of the forest causes extreme client lag](https://github.com/VazkiiMods/Botania/issues/4250) | `bug` `help-wanted` | big fucking lag |
+| [Wand of the forest causes extreme client lag](https://github.com/VazkiiMods/Botania/issues/4250) |  `help-wanted` `bug` | big fucking lag |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
