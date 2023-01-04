@@ -14,7 +14,7 @@
 | [Crash in the overlay drawer](https://github.com/VazkiiMods/Botania/issues/4247) | `investigate` | Quilt |
 | [Client crash on startup](https://github.com/VazkiiMods/Botania/issues/4246) |  `cant-reproduce` `wontfix` | "my addon for Botania" |
 | [Mana Pylons not increasing Enchanting Power for Enchantment Table](https://github.com/VazkiiMods/Botania/issues/4245) | `minor` `bug` | Quilt/mixin |
-| []() | bbbb | cccc |
+| [Minor lexicon edits](https://github.com/VazkiiMods/Botania/issues/4243) | `minor` `misc-todo` | 2 issues in 1|
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
