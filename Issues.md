@@ -1,7 +1,7 @@
 
 | Name| Suggestion | Context|
 | :- | :-: | :-: |
-| [Funky mana bar for spreaders when receiving <br> mana from multiple flowers](https://github.com/VazkiiMods/Botania/issues/4261) | `investigate` `minor` | perhaps not a bug | 
+| [Funky mana bar for spreaders when receiving <br> mana from multiple flowers](https://github.com/VazkiiMods/Botania/issues/4261) | `investigate`<br> `minor` `bug` | perhaps not a bug | 
 | [Astrolabe cannot place horizontal logs](https://github.com/VazkiiMods/Botania/issues/4260) |  `minor` `bug`  |  |
 | [Wand of the Forest spreader beam ignores all blocks](https://github.com/VazkiiMods/Botania/issues/4259) | `minor` `bug`  | bug as old as Botania ? |
 | [Crash while rendering a Block Entity](https://github.com/VazkiiMods/Botania/issues/4257) | `investigate` | Forge |
