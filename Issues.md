@@ -17,7 +17,7 @@
 | [Minor lexicon edits](https://github.com/VazkiiMods/Botania/issues/4243) | `minor` `misc-todo` | 2 issues in 1|
 | [Banners symbol from Botania doesn't work](https://github.com/VazkiiMods/Botania/issues/4241) | `minor` `bug` | Fabric/mixin |
 | [Implement REI support on Forge](https://github.com/VazkiiMods/Botania/issues/4239) | `minor` | feature request |
-| []() | bbbb | cccc |
+| [Search bar under the Botania creative tab](https://github.com/VazkiiMods/Botania/issues/4232) | `minor`| Fabric/mixin |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
