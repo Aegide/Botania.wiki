@@ -26,8 +26,3 @@
 | [Some blocks can't be rotated from the side](https://github.com/VazkiiMods/Botania/issues/4201) | `minor` `bug` | |
 | [EMI compat for Corporea requests](https://github.com/VazkiiMods/Botania/issues/4200) | `minor` | feature request |
 | [Can't place water in apothecary](https://github.com/VazkiiMods/Botania/issues/4196) | `help-wanted` `bug` | Forge |
-| []() | bbbb | cccc |
-| []() | bbbb | cccc |
-| []() | bbbb | cccc |
-| []() | bbbb | cccc |
-| []() | bbbb | cccc |
