@@ -18,7 +18,7 @@
 | [Banners symbol from Botania doesn't work](https://github.com/VazkiiMods/Botania/issues/4241) | `minor` `bug` | Fabric/mixin |
 | [Implement REI support on Forge](https://github.com/VazkiiMods/Botania/issues/4239) | `minor` | feature request |
 | [Search bar under the Botania creative tab](https://github.com/VazkiiMods/Botania/issues/4232) | `minor`| Fabric/mixin |
-| [Pylons are visible through blindness](https://github.com/VazkiiMods/Botania/issues/4226) | `help-wanted` `bug` | render issues |
+| [Pylons are visible through blindness](https://github.com/VazkiiMods/Botania/issues/4226) | `minor` `bug` `help-wanted` | render issues |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
