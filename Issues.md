@@ -19,8 +19,8 @@
 | [Implement REI support on Forge](https://github.com/VazkiiMods/Botania/issues/4239) | `minor` | feature request |
 | [Search bar under the Botania creative tab](https://github.com/VazkiiMods/Botania/issues/4232) | `minor`| Fabric/mixin |
 | [Pylons are visible through blindness](https://github.com/VazkiiMods/Botania/issues/4226) | `minor` `bug` `help-wanted` | render issues |
-| []() | bbbb | cccc |
-| []() | bbbb | cccc |
+| [Warp Bore lens behavior inconsistent with documentation](https://github.com/VazkiiMods/Botania/issues/4225) | `investigate`| TL;DR |
+| [Petal apothecary comparator output](https://github.com/VazkiiMods/Botania/issues/4223) | `minor` | feature request |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
