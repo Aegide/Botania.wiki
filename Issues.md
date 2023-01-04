@@ -2,8 +2,8 @@
 | Name| Suggestion | Context|
 | :- | :-: | :-: |
 | [Funky mana bar for spreaders when receiving mana from multiple flowers](https://github.com/VazkiiMods/Botania/issues/4261) | `investigate` `minor` | perhaps not a bug | 
-| [Astrolabe cannot place horizontal logs](https://github.com/VazkiiMods/Botania/issues/4260) |  `bug` `minor` |  |
-| [Wand of the Forest spreader beam ignores all blocks](https://github.com/VazkiiMods/Botania/issues/4259) | `bug` `minor` | bug as old as the mod ? |
+| [Astrolabe cannot place horizontal logs](https://github.com/VazkiiMods/Botania/issues/4260) |  `minor` `bug`  |  |
+| [Wand of the Forest spreader beam ignores all blocks](https://github.com/VazkiiMods/Botania/issues/4259) | `minor` `bug`  | bug as old as the mod ? |
 | [Crash while rendering a Block Entity](https://github.com/VazkiiMods/Botania/issues/4257) | `investigate` | |
 | [Ring of Odin - health level does not save](https://github.com/VazkiiMods/Botania/issues/4255) | `investigate` `minor` | forge/curios|
 | [Bergamutes don't work on endoflames](https://github.com/VazkiiMods/Botania/issues/4254) | `bug` `minor` | forge/sounds |
@@ -13,7 +13,7 @@
 | [Corporea index doesn't localize](https://github.com/VazkiiMods/Botania/issues/4248) | `cant-reproduce` | |
 | [Crash in the overlay drawer](https://github.com/VazkiiMods/Botania/issues/4247) | `investigate` | |
 | [Client crash on startup](https://github.com/VazkiiMods/Botania/issues/4246) |  `cant-reproduce` `wontfix` | "my addon for Botania" |
-| []() | bbbb | cccc |
+| [Mana Pylons not increasing Enchanting Power for Enchantment Table](https://github.com/VazkiiMods/Botania/issues/4245) | `minor` `bug` | Quilt/mixin |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
