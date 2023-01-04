@@ -8,7 +8,7 @@
 | [Ring of Odin - health level does not save](https://github.com/VazkiiMods/Botania/issues/4255) | `investigate` `minor` | forge/curios|
 | [Bergamutes don't work on endoflames](https://github.com/VazkiiMods/Botania/issues/4254) | `minor` `bug`  | forge/sounds |
 | [Botania breaks the loom](https://github.com/VazkiiMods/Botania/issues/4253) | `minor` `bug` | forge/loom |
-| [Pasture seeds only consider current Y level](https://github.com/VazkiiMods/Botania/issues/4251) | `minor`| missing feature |
+| [Pasture seeds only consider current Y level](https://github.com/VazkiiMods/Botania/issues/4251) | `minor`| feature request |
 | [Wand of the forest causes extreme client lag](https://github.com/VazkiiMods/Botania/issues/4250) |  `help-wanted` `bug` | big fucking lag |
 | [Corporea index doesn't localize](https://github.com/VazkiiMods/Botania/issues/4248) | `cant-reproduce` | |
 | [Crash in the overlay drawer](https://github.com/VazkiiMods/Botania/issues/4247) | `investigate` | Quilt |
@@ -16,7 +16,7 @@
 | [Mana Pylons not increasing Enchanting Power for Enchantment Table](https://github.com/VazkiiMods/Botania/issues/4245) | `minor` `bug` | Quilt/mixin |
 | [Minor lexicon edits](https://github.com/VazkiiMods/Botania/issues/4243) | `minor` `misc-todo` | 2 issues in 1|
 | [Banners symbol from Botania doesn't work](https://github.com/VazkiiMods/Botania/issues/4241) | `minor` `bug` | Fabric/mixin |
-| []() | bbbb | cccc |
+| [Implement REI support on Forge](https://github.com/VazkiiMods/Botania/issues/4239) | `minor` | feature request |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
