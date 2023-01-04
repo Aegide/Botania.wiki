@@ -11,7 +11,7 @@
 | [Pasture seeds only consider current Y level](https://github.com/VazkiiMods/Botania/issues/4251) | `minor`| missing feature |
 | [Wand of the forest causes extreme client lag](https://github.com/VazkiiMods/Botania/issues/4250) |  `help-wanted` `bug` | big fucking lag |
 | [Corporea index doesn't localize](https://github.com/VazkiiMods/Botania/issues/4248) | `cant-reproduce` | |
-| []() | bbbb | cccc |
+| [Crash in the overlay drawer](https://github.com/VazkiiMods/Botania/issues/4247) | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
