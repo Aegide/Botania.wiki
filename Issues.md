@@ -21,7 +21,7 @@
 | [Pylons are visible through blindness](https://github.com/VazkiiMods/Botania/issues/4226) | `minor` `bug` `help-wanted` | render issues |
 | [Warp Bore lens behavior inconsistent with documentation](https://github.com/VazkiiMods/Botania/issues/4225) | `investigate`| TL;DR |
 | [Petal apothecary comparator output](https://github.com/VazkiiMods/Botania/issues/4223) | `minor` | feature request |
-| []() | bbbb | cccc |
+| [Warp + flare lenses have no special use](https://github.com/VazkiiMods/Botania/issues/4211) | `minor` | feature request |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
