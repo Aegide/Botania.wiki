@@ -24,7 +24,7 @@
 | [Warp + flare lenses have no special use](https://github.com/VazkiiMods/Botania/issues/4211) | `minor` | feature request |
 | [Outdated poolCart entry](https://github.com/VazkiiMods/Botania/issues/4202) | `investigate` `misc-todo` | |
 | [Some blocks can't be rotated from the side](https://github.com/VazkiiMods/Botania/issues/4201) | `minor` `bug` | |
-| []() | bbbb | cccc |
+| [EMI compat for Corporea requests](https://github.com/VazkiiMods/Botania/issues/4200) | `minor` | feature request |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
 | []() | bbbb | cccc |
