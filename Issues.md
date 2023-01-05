@@ -9,6 +9,11 @@
 
 #2128/2 - Mana Prism interaction with Laputa - bug
 
+#3058 - crafting_multi template doesn't cycle title - fixed
+
+#3097 - Lightning particle effect is broken - fixed
+
+
 
 
 
