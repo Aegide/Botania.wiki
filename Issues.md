@@ -1,9 +1,24 @@
 
+
+
+<br> 
+<br> 
+<br> 
+
+
+#49 Thing is broken | This issue can probably be closed it's not relevant anymore
+#51 mana pool rendering is broken | important issue that needs fix
+
+<br> 
+<br>
+<br> 
+
+
 | Name| Suggestion | Context|
 | :- | :-: | :-: |
-| [Funky mana bar for spreaders when receiving <br> mana from multiple flowers](https://github.com/VazkiiMods/Botania/issues/4261) | `minor` `bug` |  | 
+| [Funky mana bar for spreaders when receiving <br> mana from multiple flowers](https://github.com/VazkiiMods/Botania/issues/4261) | `minor` `bug` | mana desync | 
 | [Astrolabe cannot place horizontal logs](https://github.com/VazkiiMods/Botania/issues/4260) |  `minor` `bug`  | |
-| [Wand of the Forest spreader beam ignores all blocks](https://github.com/VazkiiMods/Botania/issues/4259) | `minor` `bug`  | |
+| [Wand of the Forest spreader beam ignores all blocks](https://github.com/VazkiiMods/Botania/issues/4259) | `minor` `bug`  | mana desync |
 | [Crash while rendering a Block Entity](https://github.com/VazkiiMods/Botania/issues/4257) | `investigate` | Forge |
 | [Ring of Odin - health level does not save](https://github.com/VazkiiMods/Botania/issues/4255) | `investigate` `minor` | forge/curios|
 | [Bergamutes don't work on endoflames](https://github.com/VazkiiMods/Botania/issues/4254) | `minor` `bug`  | forge/sounds |
