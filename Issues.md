@@ -5,11 +5,9 @@
 <br> 
 <br> 
 
+#3223 - Wand of Forest rotating double chests - (bug)
 
-
-
-
-
+#3147 - Petal support for Flower Pouch - (feature)
 
 #3145 - Unpickupable Crystal Bow arrows - (fixed)
 
