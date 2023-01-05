@@ -5,6 +5,10 @@
 <br> 
 <br> 
 
+
+#3353 - Reimplement access to accessory slots on trinket case - (feature)
+
+
 #3223 - Wand of Forest rotating double chests - (bug)
 
 #3147 - Petal support for Flower Pouch - (feature)
