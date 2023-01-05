@@ -7,7 +7,7 @@
 
 #3500 - The Spectator item lag - (fixed?)
 
-#3506 - Bore lens can not be used to break sugar cane - (bug)
+#3506 - Bore lens can not be used to break sugar cane - (feature)
 
 #3567 - Inconsistent redstone behavior - (modpack)
 
