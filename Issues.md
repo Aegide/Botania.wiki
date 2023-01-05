@@ -5,6 +5,14 @@
 <br> 
 <br> 
 
+
+
+#3491/2 - angery tiny potato (feature)
+
+#3491/1 - wearable tiny potato (done)
+
+#3443 - Default orechid ore weights - (feature)
+
 #3439 - Static trinket case icon - (feature)
 
 #3353 - Reimplement access to accessory slots on trinket case - (feature)
