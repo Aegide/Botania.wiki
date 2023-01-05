@@ -5,8 +5,11 @@
 <br> 
 <br> 
 
+#2128/1 - Shard of Laputa cutting tall flowers - bug
+#2128/2 - Mana Prism interaction with Laputa - bug
 
-#49 Thing is broken | This issue can probably be closed it's not relevant anymore
+
+#49 Thing is broken / This issue can probably be closed it's not relevant anymore
 #51 mana pool rendering is broken | important issue that needs fix
 
 <br> 
