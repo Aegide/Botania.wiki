@@ -5,17 +5,23 @@
 <br> 
 <br> 
 
-#2128/1 - Shard of Laputa cutting tall flowers - (bug)
 
-#2128/2 - Mana Prism interaction with Laputa - (fixed)
 
-#3058 - crafting_multi template doesn't cycle title - (fixed)
 
-#3097 - Lightning particle effect is broken - (fixed)
+
+
+
+
 
 #3101 - Unobtainable items in Garden of Glass - (feature)
 
+#3097 - Lightning particle effect is broken - (fixed)
 
+#3058 - crafting_multi template doesn't cycle title - (fixed)
+
+#2128/2 - Mana Prism interaction with Laputa - (fixed)
+
+#2128/1 - Shard of Laputa cutting tall flowers - (bug)
 
 <br> 
 <br>
