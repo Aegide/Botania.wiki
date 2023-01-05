@@ -11,7 +11,7 @@
 
 
 
-#3145 - Unpickupable Crystal Bow arrows - (TODO)
+#3145 - Unpickupable Crystal Bow arrows - (fixed)
 
 #3101 - Unobtainable items in Garden of Glass - (feature)
 
