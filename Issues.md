@@ -9,11 +9,11 @@
 
 #3506 - Bore lens can not be used to break sugar cane - (bug)
 
-#3567 - inconsistent redstone behavior - (modpack)
+#3567 - Inconsistent redstone behavior - (modpack)
 
-#3491/2 - angery tiny potato (feature)
+#3491/2 - Angery tiny potato (feature)
 
-#3491/1 - wearable tiny potato (done)
+#3491/1 - Wearable tiny potato (done)
 
 #3443 - Default orechid ore weights - (feature)
 
@@ -31,7 +31,7 @@
 
 #3097 - Lightning particle effect is broken - (fixed)
 
-#3058 - crafting_multi template doesn't cycle title - (fixed)
+#3058 - Template crafting_multi doesn't cycle title - (fixed)
 
 #2128/2 - Mana Prism interaction with Laputa - (fixed)
 
