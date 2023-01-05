@@ -13,7 +13,7 @@
 
 #3097 - Lightning particle effect is broken - fixed
 
-
+#3101 - Unobtainable items in Garden of Glass - feature
 
 
 
