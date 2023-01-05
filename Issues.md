@@ -5,7 +5,7 @@
 <br> 
 <br> 
 
-#3500 - The Spectator item lag - (bug)
+#3500 - The Spectator item lag - (fixed?)
 
 #3506 - Bore lens can not be used to break sugar cane - (bug)
 
