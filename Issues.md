@@ -5,9 +5,9 @@
 <br> 
 <br> 
 
+#3439 - Static trinket case icon - (feature)
 
 #3353 - Reimplement access to accessory slots on trinket case - (feature)
-
 
 #3223 - Wand of Forest rotating double chests - (bug)
 
