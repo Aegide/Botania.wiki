@@ -9,6 +9,65 @@
 
 
 
+
+# Page 3
+
+#4006 - displayRelatives draws an extraneous line between the Master Corporea Spark and a seemingly random other spark on the network, even if they can't connect - TODO
+
+#4000 - Allow dripping dripstone to fill apothecaries 
+
+#3999 - AE2 seeds in Open Crate don't drop straight down  
+
+#3987 - Add more tests  
+
+#3951 - Some textures do not render when using shaders
+
+#3939 - Cirrus and Nimbus amulets can give an extra jump if timed properly  
+
+#3936 - Overhaul burst simulation code  
+
+#3917 - Force Relay bug  
+
+#3912 - Gaia is completely invisable  
+
+#3908 - Thunder Caller Lightening Effect Does Not Show on Server  
+
+#3906 - With two nearby tiny planet blocks, an arbitrary one takes precedence  
+
+#3893 - Sugar Cane Cannot be Planted on Vivid Grass Without Water  
+
+#3848 - Terra Blade distant attack on guardian causes damage from its thorns  
+
+#3848 - Terra Blade distant attack on guardian causes damage from its thorns  
+
+#3794 - Gaia Loot Bug with RFTools and Botania  
+
+#3784 - Inconsistency with configuring rannuncarpus with wand of the forest  
+
+#3774 - Rod of Shifting crust cannot replace lit redstone ore on right-click  
+
+#3716 - Rod rebalance and adjustment master list  
+
+#3709 - Manufactory Halo cannot set recipes from Immersive Engineering with fluid buckets in them  
+
+#3691 - Lexica crash when ctrl open from JEI 
+
+#3668 - Ring of Loki only places up to a stack of blocks  
+
+#3666 - Corporea Retainers do not respect current spark color when re-submitting
+
+#3634 - Spark Augments are an enum rather than an API interface 
+
+#3631 - Lexica Botania not unlocking chapters/re-locking after finally unlocking 
+
+#3629 - No Flugel Tiara boost cooldown when wearing Mekanism Mekasuit with gravitational modulating unit 
+
+<br> 
+<br> 
+<br> 
+
+# Page 4
+
 #3567 - Mana spreader+lens inconsistent redstone behaviour - (modpack)
 
 #3506 - Bore lens can not be used to break sugar cane - (feature)
@@ -44,7 +103,17 @@
 <br> 
 <br>
 <br> 
+<br> 
+<br>
+<br> 
+<br> 
+<br>
+<br> 
+<br> 
+<br>
+<br> 
 
+# Old
 
 | Name| Suggestion | Context|
 | :- | :-: | :-: |
