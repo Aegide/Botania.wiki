@@ -44,7 +44,7 @@
 
 #3784 - Inconsistency with configuring rannuncarpus with wand of the forest - (TODO)
 
-#3774 - Rod of Shifting crust cannot replace lit redstone ore on right-click - (TODO)
+#3774 - Rod of Shifting crust cannot replace lit redstone ore on right-click - (bug)
 
 #3716 - Rod rebalance and adjustment master list - (TODO)
 
