@@ -40,7 +40,7 @@
 
 #3848 - Terra Blade distant attack on guardian causes damage from its thorns - (TODO)
 
-#3794 - Gaia Loot Bug with RFTools and Botania - (TODO)
+#3794 - Gaia Loot Bug with RFTools and Botania - (modpack)
 
 #3784 - Inconsistency with configuring rannuncarpus with wand of the forest - (TODO)
 
