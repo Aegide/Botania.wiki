@@ -46,7 +46,7 @@
 
 #3774 - Rod of Shifting crust cannot replace lit redstone ore on right-click - (bug)
 
-#3716 - Rod rebalance and adjustment master list - (TODO)
+#3716 - Rod rebalance and adjustment master list - (feature)
 
 #3709 - Manufactory Halo cannot set recipes from Immersive Engineering with fluid buckets in them - (modpack)
 
