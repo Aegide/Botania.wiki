@@ -20,7 +20,7 @@
 
 #3987 - Add more tests - (feature)
 
-#3951 - Some textures do not render when using shaders - (TODO)
+#3951 - Some textures do not render when using shaders - (modpack)
 
 #3939 - Cirrus and Nimbus amulets can give an extra jump if timed properly - (TODO)
 
