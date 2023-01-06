@@ -52,7 +52,7 @@
 
 #3691 - Lexica crash when ctrl open from JEI - (modpack)
 
-#3668 - Ring of Loki only places up to a stack of blocks - (TODO)
+#3668 - Ring of Loki only places up to a stack of blocks - (bug)
 
 #3666 - Corporea Retainers do not respect current spark color when re-submitting - (TODO)
 
