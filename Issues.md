@@ -28,7 +28,7 @@
 
 #3917 - Force Relay bug - (TODO)
 
-#3912 - Gaia is completely invisable - (TODO)
+#3912 - Gaia is completely invisable - (modpack)
 
 #3908 - Thunder Caller Lightening Effect Does Not Show on Server - (multiplayer)
 
