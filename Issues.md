@@ -60,7 +60,7 @@
 
 #3631 - Lexica Botania not unlocking chapters/re-locking after finally unlocking - (TODO)
 
-#3629 - No Flugel Tiara boost cooldown when wearing Mekanism Mekasuit with gravitational modulating unit - (TODO)
+#3629 - No Flugel Tiara boost cooldown when wearing Mekanism Mekasuit with gravitational modulating unit - (modpack)
 
 <br> 
 <br> 
