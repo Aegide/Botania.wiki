@@ -12,55 +12,55 @@
 
 # Page 3
 
-#4006 - displayRelatives draws an extraneous line between the Master Corporea Spark and a seemingly random other spark on the network, even if they can't connect - TODO
+#4006 - displayRelatives draws an extraneous line between the Master Corporea Spark and a seemingly random other spark on the network, even if they can't connect - (TODO)
 
-#4000 - Allow dripping dripstone to fill apothecaries 
+#4000 - Allow dripping dripstone to fill apothecaries - (TODO)
 
-#3999 - AE2 seeds in Open Crate don't drop straight down  
+#3999 - AE2 seeds in Open Crate don't drop straight down - (TODO)
 
-#3987 - Add more tests  
+#3987 - Add more tests - (TODO)
 
-#3951 - Some textures do not render when using shaders
+#3951 - Some textures do not render when using shaders - (TODO)
 
-#3939 - Cirrus and Nimbus amulets can give an extra jump if timed properly  
+#3939 - Cirrus and Nimbus amulets can give an extra jump if timed properly - (TODO)
 
-#3936 - Overhaul burst simulation code  
+#3936 - Overhaul burst simulation code - (TODO)
 
-#3917 - Force Relay bug  
+#3917 - Force Relay bug - (TODO)
 
-#3912 - Gaia is completely invisable  
+#3912 - Gaia is completely invisable - (TODO)
 
-#3908 - Thunder Caller Lightening Effect Does Not Show on Server  
+#3908 - Thunder Caller Lightening Effect Does Not Show on Server - (TODO)
 
-#3906 - With two nearby tiny planet blocks, an arbitrary one takes precedence  
+#3906 - With two nearby tiny planet blocks, an arbitrary one takes precedence - (TODO)
 
-#3893 - Sugar Cane Cannot be Planted on Vivid Grass Without Water  
+#3893 - Sugar Cane Cannot be Planted on Vivid Grass Without Water - (TODO)
 
-#3848 - Terra Blade distant attack on guardian causes damage from its thorns  
+#3848 - Terra Blade distant attack on guardian causes damage from its thorns - (TODO)
 
-#3848 - Terra Blade distant attack on guardian causes damage from its thorns  
+#3848 - Terra Blade distant attack on guardian causes damage from its thorns - (TODO)
 
-#3794 - Gaia Loot Bug with RFTools and Botania  
+#3794 - Gaia Loot Bug with RFTools and Botania - (TODO)
 
-#3784 - Inconsistency with configuring rannuncarpus with wand of the forest  
+#3784 - Inconsistency with configuring rannuncarpus with wand of the forest - (TODO)
 
-#3774 - Rod of Shifting crust cannot replace lit redstone ore on right-click  
+#3774 - Rod of Shifting crust cannot replace lit redstone ore on right-click - (TODO)
 
-#3716 - Rod rebalance and adjustment master list  
+#3716 - Rod rebalance and adjustment master list - (TODO)
 
-#3709 - Manufactory Halo cannot set recipes from Immersive Engineering with fluid buckets in them  
+#3709 - Manufactory Halo cannot set recipes from Immersive Engineering with fluid buckets in them - (TODO)
 
-#3691 - Lexica crash when ctrl open from JEI 
+#3691 - Lexica crash when ctrl open from JEI - (TODO)
 
-#3668 - Ring of Loki only places up to a stack of blocks  
+#3668 - Ring of Loki only places up to a stack of blocks - (TODO)
 
-#3666 - Corporea Retainers do not respect current spark color when re-submitting
+#3666 - Corporea Retainers do not respect current spark color when re-submitting - (TODO)
 
-#3634 - Spark Augments are an enum rather than an API interface 
+#3634 - Spark Augments are an enum rather than an API interface - (TODO)
 
-#3631 - Lexica Botania not unlocking chapters/re-locking after finally unlocking 
+#3631 - Lexica Botania not unlocking chapters/re-locking after finally unlocking - (TODO)
 
-#3629 - No Flugel Tiara boost cooldown when wearing Mekanism Mekasuit with gravitational modulating unit 
+#3629 - No Flugel Tiara boost cooldown when wearing Mekanism Mekasuit with gravitational modulating unit - (TODO)
 
 <br> 
 <br> 
