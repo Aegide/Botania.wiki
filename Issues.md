@@ -30,7 +30,7 @@
 
 #3912 - Gaia is completely invisable - (TODO)
 
-#3908 - Thunder Caller Lightening Effect Does Not Show on Server - (TODO)
+#3908 - Thunder Caller Lightening Effect Does Not Show on Server - (multiplayer)
 
 #3906 - With two nearby tiny planet blocks, an arbitrary one takes precedence - (TODO)
 
