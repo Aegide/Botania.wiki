@@ -16,7 +16,7 @@
 
 #4000 - Allow dripping dripstone to fill apothecaries - (feature)
 
-#3999 - AE2 seeds in Open Crate don't drop straight down - (TODO)
+#3999 - AE2 seeds in Open Crate don't drop straight down - (modpack)
 
 #3987 - Add more tests - (TODO)
 
