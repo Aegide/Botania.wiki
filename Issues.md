@@ -24,7 +24,7 @@
 
 #3939 - Cirrus and Nimbus amulets can give an extra jump if timed properly - (TODO)
 
-#3936 - Overhaul burst simulation code - (TODO)
+#3936 - Overhaul burst simulation code - (code)
 
 #3917 - Force Relay bug - (TODO)
 
