@@ -15,7 +15,7 @@
 
 #3491/1 - Wearable tiny potato (done)
 
-#3443 - Default orechid ore weights - (feature)
+#3443 - Update orechid ore weights - (feature)
 
 #3439 - Static trinket case icon - (feature)
 
