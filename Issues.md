@@ -5,11 +5,15 @@
 <br> 
 <br> 
 
-#3500 - The Spectator item lag - (fixed?)
+
+
+
+
+#3567 - Mana spreader+lens inconsistent redstone behaviour - (modpack)
 
 #3506 - Bore lens can not be used to break sugar cane - (feature)
 
-#3567 - Mana spreader+lens inconsistent redstone behaviour - (modpack)
+#3500 - The Spectator item lag - (fixed?)
 
 #3491/2 - Angery tiny potato (feature)
 
