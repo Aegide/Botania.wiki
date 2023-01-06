@@ -25,7 +25,7 @@
 
 #3147 - Petal support for Flower Pouch - (feature)
 
-#3145 - Unpickupable Crystal Bow arrows - (fixed)
+#3145 - Mundane arrows fired from Crystal Bow aren't pickupable - (fixed)
 
 #3101 - Unobtainable odds and ends in Garden of Glass - (feature)
 
