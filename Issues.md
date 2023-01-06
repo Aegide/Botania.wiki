@@ -31,7 +31,7 @@
 
 #3097 - Lightning particle effect is broken - (fixed)
 
-#3058 - Template crafting_multi doesn't cycle title - (fixed)
+#3058 - Patchouli crafting_multi template doesn't cycle title - (fixed)
 
 #2128/2 - Mana Prism interaction with Laputa - (fixed)
 
