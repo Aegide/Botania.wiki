@@ -50,7 +50,7 @@
 
 #3709 - Manufactory Halo cannot set recipes from Immersive Engineering with fluid buckets in them - (TODO)
 
-#3691 - Lexica crash when ctrl open from JEI - (TODO)
+#3691 - Lexica crash when ctrl open from JEI - (modpack)
 
 #3668 - Ring of Loki only places up to a stack of blocks - (TODO)
 
