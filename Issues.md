@@ -21,7 +21,7 @@
 
 #3353 - Reimplement access to accessory slots on trinket case - (feature)
 
-#3223 - Wand of Forest rotating double chests - (bug)
+#3223 - Wand of Forest rotating Double Chests or Extended Pistons goes funky - (bug)
 
 #3147 - Allow petals to go in the Flower Bag  - (feature)
 
