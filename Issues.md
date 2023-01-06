@@ -48,7 +48,7 @@
 
 #3716 - Rod rebalance and adjustment master list - (TODO)
 
-#3709 - Manufactory Halo cannot set recipes from Immersive Engineering with fluid buckets in them - (TODO)
+#3709 - Manufactory Halo cannot set recipes from Immersive Engineering with fluid buckets in them - (modpack)
 
 #3691 - Lexica crash when ctrl open from JEI - (modpack)
 
