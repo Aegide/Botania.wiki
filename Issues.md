@@ -18,7 +18,7 @@
 
 #3999 - AE2 seeds in Open Crate don't drop straight down - (modpack)
 
-#3987 - Add more tests - (feature)
+#3987 - Add more tests - (code)
 
 #3951 - Some textures do not render when using shaders - (modpack)
 
@@ -56,7 +56,7 @@
 
 #3666 - Corporea Retainers do not respect current spark color when re-submitting - (TODO)
 
-#3634 - Spark Augments are an enum rather than an API interface - (TODO)
+#3634 - Spark Augments are an enum rather than an API interface - (code)
 
 #3631 - Lexica Botania not unlocking chapters/re-locking after finally unlocking - (TODO)
 
