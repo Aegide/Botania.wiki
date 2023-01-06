@@ -23,7 +23,7 @@
 
 #3223 - Wand of Forest rotating double chests - (bug)
 
-#3147 - Petal support for Flower Pouch - (feature)
+#3147 - Allow petals to go in the Flower Bag  - (feature)
 
 #3145 - Mundane arrows fired from Crystal Bow aren't pickupable - (fixed)
 
