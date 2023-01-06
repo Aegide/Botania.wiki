@@ -9,7 +9,7 @@
 
 #3506 - Bore lens can not be used to break sugar cane - (feature)
 
-#3567 - Inconsistent redstone behavior - (modpack)
+#3567 - Mana spreader+lens inconsistent redstone behaviour - (modpack)
 
 #3491/2 - Angery tiny potato (feature)
 
