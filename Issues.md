@@ -34,7 +34,7 @@
 
 #3906 - With two nearby tiny planet blocks, an arbitrary one takes precedence - (TODO)
 
-#3893 - Sugar Cane Cannot be Planted on Vivid Grass Without Water - (TODO)
+#3893 - Sugar Cane Cannot be Planted on Vivid Grass Without Water - (feature)
 
 #3848 - Terra Blade distant attack on guardian causes damage from its thorns - (TODO)
 
