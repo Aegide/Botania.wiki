@@ -14,7 +14,7 @@
 
 #4006 - displayRelatives draws an extraneous line between the Master Corporea Spark and a seemingly random other spark on the network, even if they can't connect - (TODO)
 
-#4000 - Allow dripping dripstone to fill apothecaries - (TODO)
+#4000 - Allow dripping dripstone to fill apothecaries - (feature)
 
 #3999 - AE2 seeds in Open Crate don't drop straight down - (TODO)
 
