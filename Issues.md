@@ -18,7 +18,7 @@
 
 #3999 - AE2 seeds in Open Crate don't drop straight down - (modpack)
 
-#3987 - Add more tests - (TODO)
+#3987 - Add more tests - (feature)
 
 #3951 - Some textures do not render when using shaders - (TODO)
 
